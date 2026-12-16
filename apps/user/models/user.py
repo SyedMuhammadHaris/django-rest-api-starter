@@ -16,7 +16,7 @@ class User(AbstractBaseUser):
     username = None
 
     def __str__(self):
-        return self.pk
+        return self.email
     
     objects = UserManager()
     USERNAME_FIELD = 'email'
